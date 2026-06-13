@@ -48,9 +48,10 @@ python banking_app.py
 
 ![Smart Banking System]
 
-c:\Users\hp\Pictures\Screenshots\Screenshot 2026-06-13 122308.png
+<img width="1918" height="1017" alt="Screenshot 2026-06-13 122308" src="https://github.com/user-attachments/assets/c3997894-d2fe-4659-bf7d-3c18d438c1fe" />
 
-c:\Users\hp\Pictures\Screenshots\Screenshot 2026-06-13 122334.png
+<img width="1918" height="1020" alt="Screenshot 2026-06-13 122334" src="https://github.com/user-attachments/assets/6546a0b4-1da4-4695-a7d7-f54bab03ad4f" />
+
 
 ## Author
 
